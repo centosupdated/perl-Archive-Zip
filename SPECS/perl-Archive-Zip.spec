@@ -1,6 +1,6 @@
 Name:           perl-Archive-Zip
 Version:        1.59
-Release:        4%{?dist}
+Release:        5%{?dist}
 Summary:        Perl library for accessing Zip archives
 
 Group:          Development/Libraries
@@ -107,6 +107,9 @@ make test
 
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.59-5
+- Rebuild with enable hardening (bug #1636329)
+
 * Tue Jul 10 2018 Petr Pisar <ppisar@redhat.com> - 1.59-4
 - Fix CVE-2018-10860 (a directory and symbolic link traversal) (bug #1596131)
 
